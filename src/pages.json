@@ -1,0 +1,165 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^ios-(.*)": "@/components/ios-$1.vue",
+      "^mj-(.*)": "@/components/mj-$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/home/home",
+      "style": {
+        "navigationBarTitleText": "麻将助手",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/match/match",
+      "style": {
+        "navigationBarTitleText": "对局",
+        "enableShareAppMessage": true
+      }
+    },
+    {
+      "path": "pages/mine/mine",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTextStyle": "black"
+      }
+    },
+    {
+      "path": "pages/match/detail",
+      "style": {
+        "navigationBarTitleText": "对局桌面",
+        "enableShareAppMessage": true
+      }
+    },
+    {
+      "path": "pages/match/report-detail",
+      "style": {
+        "navigationBarTitleText": "同桌标记详情"
+      }
+    },
+    {
+      "path": "pages/match/report",
+      "style": {
+        "navigationBarTitleText": "举报同桌"
+      }
+    },
+    {
+      "path": "pages/mine/matches",
+      "style": {
+        "navigationBarTitleText": "我的对局",
+        "enableShareAppMessage": true
+      }
+    },
+    {
+      "path": "pages/mine/records",
+      "style": {
+        "navigationBarTitleText": "我的战绩"
+      }
+    },
+    {
+      "path": "pages/mine/poster",
+      "style": {
+        "navigationBarTitleText": "我的海报",
+        "enableShareAppMessage": true
+      }
+    },
+    {
+      "path": "pages/mine/profile",
+      "style": {
+        "navigationBarTitleText": "我的资料"
+      }
+    },
+    {
+      "path": "pages/mine/review",
+      "style": {
+        "navigationBarTitleText": "进度查询"
+      }
+    },
+    {
+      "path": "pages/mine/review-report",
+      "style": {
+        "navigationBarTitleText": "举报详情"
+      }
+    },
+    {
+      "path": "pages/mine/review-appeal",
+      "style": {
+        "navigationBarTitleText": "申诉详情"
+      }
+    },
+    {
+      "path": "pages/mine/appeal",
+      "style": {
+        "navigationBarTitleText": "申诉中心"
+      }
+    },
+    {
+      "path": "pages/mine/mark-appeal",
+      "style": {
+        "navigationBarTitleText": "申诉中心"
+      }
+    },
+    {
+      "path": "pages/mine/my-reports",
+      "style": {
+        "navigationBarTitleText": "进度查询"
+      }
+    },
+    {
+      "path": "pages/mine/settings",
+      "style": {
+        "navigationBarTitleText": "设置"
+      }
+    },
+    {
+      "path": "pages/legal/doc",
+      "style": {
+        "navigationBarTitleText": "法律条款"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "麻将助手",
+    "navigationBarBackgroundColor": "#F4F6F4",
+    "backgroundColor": "#F4F6F4",
+    "backgroundTextStyle": "dark",
+    "navigationStyle": "default"
+  },
+  "tabBar": {
+    "color": "#7A8882",
+    "selectedColor": "#0F6B4A",
+    "backgroundColor": "#FAFBFA",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页",
+        "iconPath": "static/tab/home.png",
+        "selectedIconPath": "static/tab/home-active.png"
+      },
+      {
+        "pagePath": "pages/match/match",
+        "text": "对局",
+        "iconPath": "static/tab/match.png",
+        "selectedIconPath": "static/tab/match-active.png"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的",
+        "iconPath": "static/tab/mine.png",
+        "selectedIconPath": "static/tab/mine-active.png"
+      }
+    ]
+  }
+}
