@@ -1,6 +1,8 @@
 import { isDemoEnabled, resolveDemo } from "@/mock/demo";
 
-const BASE_URL = import.meta.env.VITE_API_BASE || "http://127.0.0.1:8080/api";
+const BASE_URL =
+  import.meta.env.VITE_API_BASE ||
+  "https://springboot-ru80-357922-6-1547122852.sh.run.tcloudbase.com/api";
 
 /**
  * 统一请求。业务失败看 body.code。演示模式下接口失败会回落本地持久化引擎。
